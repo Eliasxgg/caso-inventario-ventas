@@ -12,6 +12,14 @@ Mi aprendizaje se concentró en **tablas y relaciones de un mini ERP en MySQL, r
 
 ![Panel de QUANTY: operación de una cuenta de demostración](docs/img/03-dashboard.jpg)
 
+## Utilidad del caso y aporte que puedo respaldar
+
+Relacionar entradas, ventas y existencias permite consultar qué queda disponible y qué movimientos requieren atención. Puedo apoyar la definición de tablas y de información para reportes, desde una base académica. El prototipo permite discutir necesidades de control; no demuestra ahorro, rentabilidad ni una implantación comercial.
+
+**Tareas y base técnica:** Trabajé con el grupo las relaciones MySQL entre productos, lotes, entradas y ventas para comprender qué información necesita cada operación. La lógica FIFO y los reportes permiten seguir existencias y movimientos. Mi aporte fue de requisitos, relaciones y revisión, con implementación asistida; es una base para colaborar en consultas y reportes sencillos.
+
+**Cómo contrastarlo:** Recorrido visual de catálogo, entrada, venta y actualización de existencias, con reportes y descarga CSV. La demostración utiliza una cuenta y operaciones ficticias. Consulta también la participación y las limitaciones documentadas en este repositorio.
+
 ## De la idea al sistema
 
 QUANTY surgió en Emprendedurismo alrededor de una necesidad: una tienda que registra compras, existencias y ventas en cuadernos puede tener dificultades para relacionar esos movimientos y saber cómo marcha su operación. Una lista de productos por sí sola tampoco permite conocer qué se vendió, cuánto queda o qué lleva tiempo sin venderse.
